@@ -41,6 +41,7 @@ If you ship offline-first iOS utilities with one-time purchases, this list is fo
 
 ## App Store Connect Automation
 
+- [CaptionDeck](https://github.com/davghz/captiondeck) - Turn portrait iPhone screenshots and a TSV of headlines into 1320 × 2868 PNGs offline on macOS. Free evaluation, one-time license per app.
 - [fastlane deliver](https://docs.fastlane.tools/actions/deliver/) - Push metadata + screenshots + binary to ASC. Use with `fastlane match` for end-to-end automation.
 - [fastlane snapshot](https://docs.fastlane.tools/actions/snapshot/) - Auto-capture App Store screenshots from UITests on multiple simulators. Solves the "you need 6.7" + 6.5" + 5.5" screenshots" requirement.
 - [fastlane precheck](https://docs.fastlane.tools/actions/precheck/) - Catches some metadata issues before deliver. Doesn't catch all of them — see [autoapp-toolkit](https://github.com/jiejuefuyou/autoapp-toolkit)'s `verify_all.sh` for a more thorough pre-flight.
